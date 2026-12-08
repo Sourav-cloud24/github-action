@@ -8,3 +8,5 @@ jobs:
         run: echo "Hello, this is the first workflow in GitHub Actions"
       - name: Bye GitHub Action
         run: echo "Bye GitHub Actions"
+      - name: Found Error
+        run: exit 1
