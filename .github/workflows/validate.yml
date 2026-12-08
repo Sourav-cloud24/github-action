@@ -1,0 +1,17 @@
+name: Validate Workflow
+on: push
+jobs:
+  validate-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: get-repo-code
+        uses: actions/checkout@v4
+
+      - name: validate html files
+        run: test -f index.html
+
+      - name: validate js files
+        run: test -f script.js
+
+      - name: validate js code
+        run: node --check script.js
